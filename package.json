@@ -1,0 +1,18 @@
+{
+  "name": "unitshare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared-apartment electricity usage logger and bill splitter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node scripts/api-test.js",
+    "backup": "node scripts/backup.js",
+    "reset-password": "node scripts/reset-password.js",
+    "test:unit": "node --test test/engine.test.js",
+    "example": "node scripts/example.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
