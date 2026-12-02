@@ -2,7 +2,7 @@ app = "unit-share"
 primary_region = "iad"
 
 [env]
-  PORT = "3000"
+  PORT = "8080"
   DATA_DIR = "/data"
   TRUST_PROXY = "1"
 
@@ -11,7 +11,7 @@ primary_region = "iad"
   destination = "/data"
 
 [http_service]
-  internal_port = 3000
+  internal_port = 8080
   force_https = true
   auto_stop_machines = "off"
   auto_start_machines = true
